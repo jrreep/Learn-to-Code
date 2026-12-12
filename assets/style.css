@@ -1,12 +1,17 @@
 /* Licensed under the MIT License. See LICENSE in the repository root. */
+
 :root {
-  --text: #1d1d1f;
-  --muted: #5a5a60;
-  --accent: #2a6fdb;
-  --surface: #f5f7fa;
-  --code-bg: #1e1e2e;
-  --code-text: #f8f8f2;
-  --border: #d9dde3;
+  color-scheme: dark;
+  --text: #e6e8ee;
+  --muted: #9aa3b2;
+  --accent: #6ea8fe;
+  --accent-strong: #8fbcff;
+  --header-bg: #1b2a44;
+  --surface: #1a1f2b;
+  --code-bg: #0d1117;
+  --code-text: #e6edf3;
+  --border: #2c3445;
+  --bg: #11151d;
 }
 
 * { box-sizing: border-box; }
@@ -17,16 +22,17 @@ body {
   font-size: 1.1rem;
   line-height: 1.6;
   color: var(--text);
-  background: #fff;
+  background: var(--bg);
 }
 
 .site-header {
-  background: var(--accent);
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--border);
   padding: 0.9rem 1.25rem;
 }
 
 .site-title {
-  color: #fff;
+  color: var(--accent-strong);
   font-weight: 700;
   text-decoration: none;
   font-size: 1.2rem;
@@ -43,14 +49,6 @@ h2 { font-size: 1.4rem; margin-top: 2rem; border-bottom: 2px solid var(--border)
 
 a { color: var(--accent); }
 
-.week-label {
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 0.85rem;
-  margin: 0;
-}
-
 code {
   font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   background: var(--surface);
@@ -62,6 +60,7 @@ code {
 pre {
   background: var(--code-bg);
   color: var(--code-text);
+  border: 1px solid var(--border);
   padding: 1rem;
   border-radius: 8px;
   overflow-x: auto;
@@ -99,7 +98,7 @@ details {
 summary {
   cursor: pointer;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-strong);
 }
 
 .lesson-list li {
