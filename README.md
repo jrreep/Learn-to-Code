@@ -59,8 +59,6 @@ This repository is licensed under the MIT License. See [LICENSE](LICENSE) for th
 
 You may use, copy, modify, and share the lessons and code, including in other classes, as long as the copyright notice is kept. The software is provided without warranty.
 
-Before publishing, replace `[Your Name or School Name]` in `LICENSE` with the copyright holder's name.
-
 ## Scheduled release
 
 Each lesson has a `release_date` in its header. The site is rebuilt every Tuesday at 5:00 AM Eastern and on every change to `main`. During the build, any lesson whose `release_date` is later than today is left out of the site, so it stays hidden until its date arrives.
