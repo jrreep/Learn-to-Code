@@ -76,6 +76,21 @@ Both lines print `5`. But spaces inside quotation marks are part of the text, so
 2. Find the error: `print("Robots are cool)`. Fix it.
 3. Print `10 + 5` in two ways: once with spaces and once without. Do the results match?
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">print("Hello! I am learning Python.")
+print("I want to build a robot.")
+print(10 + 5)</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Answers</summary>
 

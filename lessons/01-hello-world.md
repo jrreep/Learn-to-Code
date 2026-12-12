@@ -27,6 +27,21 @@ Switch two lines and the program does things in a different order. Order matters
 2. Print your name on one line and your favorite food on the next.
 3. Predict the output of these lines, then run them to check: `print("B")` then `print("A")`.
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">print("Get the bread.")
+print("Add peanut butter.")
+print("Close the sandwich.")</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Answers</summary>
 

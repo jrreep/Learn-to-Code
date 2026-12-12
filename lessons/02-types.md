@@ -36,6 +36,21 @@ print("I am " + str(10))   # I am 10
 2. Print the result of `4 + 4`, then print the result of `"4" + "4"`. Explain the difference.
 3. Print `I have 3 pets` by joining text with a number.
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">print(4 + 4)
+print("4" + "4")
+print("I have " + str(3) + " pets")</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Answers</summary>
 

@@ -39,6 +39,28 @@ print("It could " + action + " " + number + " times in one minute!")
 
 Make the story longer. Can you use the number in a calculation, such as doubling it, and print the result?
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">print("Welcome to the Mad Libs Story!")
+
+name = input("Name a person: ")
+animal = input("Name an animal: ")
+color = input("Name a color: ")
+number = input("Name a number: ")
+action = input("Name an action word ending in -ing: ")
+
+print("One day, " + name + " found a " + color + " " + animal + ".")
+print("It could " + action + " " + number + " times in one minute!")</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Teacher notes</summary>
 

@@ -33,6 +33,22 @@ Anything after `#` is a **comment**. Python ignores it. It's a note for people r
 2. Print how many cookies are left if you start with `36` and eat `7`.
 3. Print the answer to `(10 + 5) * 3`. Then print `10 + 5 * 3`. Are they the same? Why not?
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">print(48 + 27)
+print(36 - 7)
+print((10 + 5) * 3)
+print(10 + 5 * 3)</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Answers</summary>
 

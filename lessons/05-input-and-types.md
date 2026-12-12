@@ -33,6 +33,23 @@ Notice `str()` changes the number back into text so it can join with other text.
 2. Ask for two numbers and print their sum.
 3. Ask for the user's birth year and print their age, assuming it's 2026.
 
+## Practice in the browser
+
+Edit the code below and press **Run**. Use **Reset** to restore the original.
+
+<div class="py-runner">
+  <textarea class="py-code" rows="8" spellcheck="false">name = input("What is your name? ")
+print("Hello, " + name + "!")
+
+age = int(input("How old are you? "))
+print("Next year you will be " + str(age + 1))</textarea>
+  <div class="py-buttons">
+    <button class="py-run" type="button">Run</button>
+    <button class="py-reset" type="button">Reset</button>
+  </div>
+  <pre class="py-output"></pre>
+</div>
+
 <details markdown="1">
 <summary>Answers</summary>
 
