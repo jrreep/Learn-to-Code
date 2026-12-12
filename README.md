@@ -58,3 +58,15 @@ Editing on GitHub is enough for most changes. To preview on your own computer, i
 This repository is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 You may use, copy, modify, and share the lessons and code, including in other classes, as long as the copyright notice is kept. The software is provided without warranty.
+
+Before publishing, replace `[Your Name or School Name]` in `LICENSE` with the copyright holder's name.
+
+## Scheduled release
+
+Each lesson has a `release_date` in its header. The site is rebuilt every Tuesday at 5:00 AM Eastern and on every change to `main`. During the build, any lesson whose `release_date` is later than today is left out of the site, so it stays hidden until its date arrives.
+
+To release a lesson early, change its `release_date` to today's date or earlier and commit. To delay one, move the date later.
+
+Times are Eastern. GitHub's scheduler runs in UTC, so the workflow checks the Eastern clock and proceeds only when it's 5:00 AM there. This handles daylight saving time automatically.
+
+**Setup:** in Settings > Pages, set **Source** to **GitHub Actions** (not "Deploy from a branch").

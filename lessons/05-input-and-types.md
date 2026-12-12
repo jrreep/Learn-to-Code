@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 5: Getting Input from the User"
 week: 5
+release_date: 2027-01-26
 ---
 
 **Concept:** A program can ask the user for a value and store it. Input always arrives as text, so you sometimes need to **convert** it to a number before doing math.

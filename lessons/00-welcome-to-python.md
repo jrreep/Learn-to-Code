@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 0: Welcome to Python"
 week: 0
+release_date: 2026-12-12
 ---
 
 **Concept:** Programming languages are tools for giving a computer instructions. The ideas carry across languages, even when the spelling changes.

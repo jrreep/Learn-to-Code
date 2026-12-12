@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 1: Instructions Run in Order"
 week: 1
+release_date: 2026-12-12
 ---
 
 **Concept:** A program is a list of instructions. The computer follows them in order, one at a time. This is called **sequence**.

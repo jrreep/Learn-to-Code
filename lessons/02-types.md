@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 2: Values Have Types"
 week: 2
+release_date: 2027-01-05
 ---
 
 **Concept:** Every value has a **type**, such as text (a string) or a whole number (an integer). The type decides what you can do with the value.

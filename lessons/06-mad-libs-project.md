@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 6: Project - Mad Libs Story"
 week: 6
+release_date: 2027-02-02
 ---
 
 **Concepts used:** sequence, text and number types, variables, expressions, and input.

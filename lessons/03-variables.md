@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 3: Variables Store Values"
 week: 3
+release_date: 2027-01-12
 ---
 
 **Concept:** A **variable** is a named box that holds a value. You can read the value, and you can change it later.

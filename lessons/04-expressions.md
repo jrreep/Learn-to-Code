@@ -2,6 +2,7 @@
 layout: lesson
 title: "Week 4: Expressions and Operators"
 week: 4
+release_date: 2027-01-19
 ---
 
 **Concept:** An **expression** is a combination of values and operators, such as `+` or `*`, that produces a result. Expressions follow an order of operations.
