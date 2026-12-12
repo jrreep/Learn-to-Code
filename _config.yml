@@ -1,0 +1,10 @@
+# Licensed under the MIT License. See LICENSE in the repository root.
+title: Python Lessons
+description: Learn to program with Python, one concept at a time.
+# Your GitHub Pages address will be jrreep.github.io/Learn-to-Code.
+# If you rename the repo, change baseurl to match.
+baseurl: "/Learn-to-Code"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
