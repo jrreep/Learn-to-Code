@@ -1,0 +1,80 @@
+# Licensed under the MIT License. See LICENSE in the repository root.
+name: Publish lessons on schedule
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # GitHub cron runs in UTC only. Eastern time is UTC-5 in winter and UTC-4
+    # in summer, so this runs at both 9:00 and 10:00 UTC on Tuesdays. The
+    # time-check step below lets only the run that falls at 5:00 AM Eastern continue.
+    - cron: "0 9,10 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check whether it is 5:00 AM Eastern
+        id: clock
+        run: |
+          HOUR=$(TZ=America/New_York date +%H)
+          if [ "$HOUR" = "05" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Eastern hour is $HOUR, not 05. Skipping this scheduled run."
+          fi
+
+      - name: Remove lessons that are not yet released
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        run: |
+          TODAY=$(TZ=America/New_York date +%F)
+          for f in lessons/*.md; do
+            RD=$(grep -m1 '^release_date:' "$f" | sed 's/release_date: *//; s/"//g')
+            if [ -n "$RD" ] && [[ "$RD" > "$TODAY" ]]; then
+              rm "$f"
+              echo "Hidden until $RD: $f"
+            fi
+          done
+
+      - name: Configure Pages
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Build site with Jekyll
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Upload site artifact
+        if: github.event_name != 'schedule' || steps.clock.outputs.run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    if: github.event_name != 'schedule' || needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
