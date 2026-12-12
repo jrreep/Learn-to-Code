@@ -58,5 +58,3 @@ Editing on GitHub is enough for most changes. To preview on your own computer, i
 This repository is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 You may use, copy, modify, and share the lessons and code, including in other classes, as long as the copyright notice is kept. The software is provided without warranty.
-
-Before publishing, replace `[Your Name or School Name]` in `LICENSE` with the copyright holder's name.
