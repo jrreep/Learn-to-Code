@@ -23,9 +23,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.clock.outputs.run }}
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Check whether it is 5:00 AM Eastern
         id: clock
@@ -69,7 +71,9 @@ jobs:
 
   deploy:
     needs: build
-    if: github.event_name != 'schedule' || needs.build.result == 'success'
+    # Deploy only when this run actually built the site. Scheduled runs
+    # outside 5:00 AM Eastern skip the build, so there is nothing to deploy.
+    if: github.event_name != 'schedule' || needs.build.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
